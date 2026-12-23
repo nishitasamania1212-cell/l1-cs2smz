@@ -1,0 +1,22 @@
+{
+  "name": "l1-cs2smz",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "culvii dev",
+    "deploy": "culvii deploy"
+  },
+  "dependencies": {
+    "@culvii/kit": "latest"
+  },
+  "devDependencies": {
+    "@culvii/cli": "latest",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
